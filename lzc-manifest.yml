@@ -6,8 +6,8 @@ application:
     - /api=http://mp.cloud.lazycat.app.moviepilot.lzcapp:3001
 services:
   mp:
-    # upstream: docker.io/jxxghp/moviepilot:3.3.8
-    image: docker.1ms.run/jxxghp/moviepilot:3.3.8
+    # upstream: docker.io/jxxghp/moviepilot:3.3.9
+    image: docker.1ms.run/jxxghp/moviepilot:3.3.9
     binds:
       - /lzcapp/var/media:/media
       - /lzcapp/var/moviepilot:/config
